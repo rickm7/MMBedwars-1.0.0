@@ -2,6 +2,8 @@
 
 BedWars for Paper with an in-game arena editor, temporary match worlds and cross-server matchmaking.
 
+**[Read the full Wiki](https://github.com/rickm7/MMBedwars-1.0.0/wiki)** · [First arena](https://github.com/rickm7/MMBedwars-1.0.0/wiki/First-arena) · [Commands and permissions](https://github.com/rickm7/MMBedwars-1.0.0/wiki/Commands-and-permissions) · [Network setup](https://github.com/rickm7/MMBedwars-1.0.0/wiki/Network) · [Troubleshooting](https://github.com/rickm7/MMBedwars-1.0.0/wiki/Troubleshooting)
+
 ## Multilingual Update · v1.0.1
 
 **[Download both plugins (ZIP)](https://github.com/rickm7/MMBedwars-1.0.0/releases/latest/download/MMBedWars.zip)** · [Release notes and SHA-256](https://github.com/rickm7/MMBedwars-1.0.0/releases/tag/v1.0.1)
