@@ -10,8 +10,8 @@ Use Java 21 or newer. This build was tested on Paper 1.21.8. Stop the server, ba
 
 | Server role | Install |
 | --- | --- |
-| Standalone Paper or game server | `MMBedwars-1.0.1-Lingue.jar` |
-| Separate Paper lobby | `MMBedwars-1.0.1-Lingue-proxy.jar` |
+| Standalone Paper or game server | `MMbedwars.jar` |
+| Separate Paper lobby | `mmbedwars-proxy.jar` |
 
 For a network, update the game servers and lobby together. The lobby JAR runs on Paper. Leave the Velocity or BungeeCord proxy unchanged.
 
