@@ -6,7 +6,7 @@ BedWars for Paper with an in-game arena editor, temporary match worlds and cross
 
 ## Multilingual Update · v1.0.1
 
-**[Download both plugins (ZIP)](https://github.com/rickm7/MMBedwars-1.0.0/releases/latest/download/MMBedWars.zip)** · [Release notes and SHA-256](https://github.com/rickm7/MMBedwars-1.0.0/releases/tag/v1.0.1)
+The MMBedwars listing is awaiting approval on **BuiltByBit**, the only planned sales channel. The full wiki is free to read.
 
 Use Java 21 or newer. This build was tested on Paper 1.21.8. Stop the server, back up your configuration and extract the ZIP. Replace any previous copy of the plugin in each server’s `plugins/` folder, then restart Paper.
 
@@ -28,5 +28,3 @@ English (`en`) · Italiano (`it`) · Français (`fr`) · Español (`es`) · Deut
 ### First match
 
 On a standalone server, keep **MULTIARENA** as the server type. Run **/mmbw** as an administrator to configure and validate an arena. Players can then join with **/bw quickjoin**.
-
-Choose **MMBedWars.zip** under Assets. The automatic GitHub archives contain only this README.
